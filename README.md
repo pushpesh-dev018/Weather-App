@@ -1,2 +1,2 @@
-# Weather-App
+# Weather-API
 html, css, javaScript
